@@ -1,0 +1,31 @@
+#include<stdio.h>
+
+struct PWM
+{
+int sensorValue;
+int dutyCycle;
+};
+
+int main()
+{
+struct PWM p;
+int i;
+
+printf("Enter sensor value: ");  
+scanf("%d",&p.sensorValue);  
+
+if(p.sensorValue>80)  
+    p.dutyCycle=80;  
+else  
+    p.dutyCycle=50;  
+
+printf("Duty Cycle = %d%%\n",p.dutyCycle);  
+
+for(i=1;i<=5;i++)  
+{  
+    printf("PWM Pulse %d\n",i);  
+}  
+
+return 0;
+
+}
